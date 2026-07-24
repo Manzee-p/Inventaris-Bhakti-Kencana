@@ -304,7 +304,7 @@
             </div>
             <div class="hero-text">
                 @auth
-                    <h1>Selamat Datang, {{ Auth::user()->name }}! 👋</h1>
+                    <h1>Selamat Datang, {{ Auth::user()->name }}!</h1>
                     <p>Kelola peminjaman ruangan dan barang dengan mudah dan cepat</p>
                     <div class="hero-cta">
                         <a href="{{ route('user.booking.create') }}" class="btn-hero-primary">
